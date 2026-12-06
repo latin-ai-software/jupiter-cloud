@@ -1,0 +1,147 @@
+# Fallback owners for code review - ensure all PRs have someone assigned for review.
+# (the last match will used so this is only used if there is no more specific code owner below)
+
+# Backend
+# is the first and gets everything to make things easier from matching syntax
+*                                   @Jupiter Drive/server-backend
+
+# Frontend
+# this will override the backend code owners if needed
+/__mocks__                          @Jupiter Drive/server-frontend
+/__tests__                          @Jupiter Drive/server-frontend
+/dist                               @Jupiter Drive/server-frontend
+/tests/playwright                   @Jupiter Drive/server-frontend
+**/css                              @Jupiter Drive/server-frontend
+**/js                               @Jupiter Drive/server-frontend
+**/src                              @Jupiter Drive/server-frontend
+*.js                                @Jupiter Drive/server-frontend
+*.cjs                               @Jupiter Drive/server-frontend
+*.mjs                               @Jupiter Drive/server-frontend
+*.ts                                @Jupiter Drive/server-frontend
+
+# dependency management
+package.json                        @Jupiter Drive/server-dependabot @Jupiter Drive/server-frontend
+package-lock.json                   @Jupiter Drive/server-dependabot
+
+# Two-Factor Authentication
+# https://github.com/Jupiter Drive/wg-two-factor-authentication#members
+**/TwoFactorAuth                    @ChristophWurst @miaulalala
+/apps/twofactor_backupcodes         @ChristophWurst @miaulalala
+/core/templates/twofactor*          @ChristophWurst @miaulalala
+
+# Limit login to IP
+# Watch login routes for https://github.com/Jupiter Drive/limit_login_to_ip
+/core/routes.php                    @Altahrim @Jupiter Drive/server-backend
+
+# OpenAPI
+openapi*.json                       @provokateurin @Jupiter Drive/server-backend
+ResponseDefinitions.php             @provokateurin @Jupiter Drive/server-backend
+
+# Files Team
+/lib/public/Files*                  @Jupiter Drive/files-backend
+/lib/public/Files_FullTextSearch    @Jupiter Drive/files-backend @GhassenKefi
+/lib/public/Share*                  @Jupiter Drive/files-backend
+/lib/private/Share*                 @Jupiter Drive/files-backend
+/apps/encryption                    @Jupiter Drive/files-backend
+/apps/encryption/src                @Jupiter Drive/files-frontend
+/apps/federatedfilesharing          @Jupiter Drive/files-backend
+/apps/federatedfilesharing/src      @Jupiter Drive/files-frontend
+/apps/files                         @Jupiter Drive/files
+/apps/files/lib                     @Jupiter Drive/files-backend
+/apps/files/tests                   @Jupiter Drive/files-backend
+/apps/files/src                     @Jupiter Drive/files-frontend @skjnldsv
+/apps/files_*                       @Jupiter Drive/files
+/apps/files_*/lib                   @Jupiter Drive/files-backend
+/apps/files_*/tests                 @Jupiter Drive/files-backend
+/apps/files_*/src                   @Jupiter Drive/files-frontend
+/apps/sharebymail                   @Jupiter Drive/files-backend
+/apps/sharebymail/src               @Jupiter Drive/files-frontend
+/apps/sharing                       @Jupiter Drive/files
+/apps/sharing/lib                   @Jupiter Drive/files-backend @provokateurin
+/apps/sharing/src                   @Jupiter Drive/files-frontend
+
+# IDP team
+/lib/public/Accounts                @Jupiter Drive/idp
+/lib/private/Accounts               @Jupiter Drive/idp
+/lib/public/Authentication          @Jupiter Drive/idp
+/lib/private/Authentication         @Jupiter Drive/idp
+/lib/public/*User*                  @Jupiter Drive/idp
+/lib/private/User                   @Jupiter Drive/idp
+/lib/public/*Group*                 @Jupiter Drive/idp
+/lib/private/Group                  @Jupiter Drive/idp
+/lib/public/Teams                   @Jupiter Drive/idp
+/lib/private/Teams                  @Jupiter Drive/idp
+/lib/public/LDAP                    @Jupiter Drive/idp
+/lib/private/LDAP                   @Jupiter Drive/idp
+/apps/lookup_server_connector       @Jupiter Drive/idp
+/apps/profile                       @Jupiter Drive/idp
+/apps/user_ldap                     @Jupiter Drive/idp
+
+# Talk team
+/lib/private/Comments               @nickvergessen @Jupiter Drive/talk-backend
+/lib/private/Federation             @nickvergessen @Jupiter Drive/talk-backend @Jupiter Drive/server-backend
+/lib/private/Talk                   @nickvergessen @Jupiter Drive/talk-backend
+/lib/public/Comments                @nickvergessen @Jupiter Drive/talk-backend
+/lib/public/Federation              @nickvergessen @Jupiter Drive/talk-backend @Jupiter Drive/server-backend
+/lib/public/OCM                     @nickvergessen @Jupiter Drive/talk-backend @Jupiter Drive/server-backend
+/lib/public/Talk                    @nickvergessen @Jupiter Drive/talk-backend
+/lib/public/UserStatus              @nickvergessen @Jupiter Drive/talk-backend @Jupiter Drive/idp
+*/Notifications/*                   @nickvergessen @Jupiter Drive/talk-backend
+
+# Integration team
+/apps/appstore                      @lukasdotcom @oleksandr-nc
+/apps/comment                       @lukasdotcom @marcelklehr
+/apps/webhook_listeners             @janepie @julien-nc
+
+# Groupware team
+/build/integration/dav_features/caldav.feature            @ChristophWurst @SebastianKrupinski @tcitworld
+/build/integration/dav_features/carddav.feature           @hamza221 @SebastianKrupinski
+/lib/private/Calendar                                     @ChristophWurst @SebastianKrupinski @tcitworld
+/lib/private/Contacts                                     @hamza221 @SebastianKrupinski
+/lib/public/Calendar                                      @ChristophWurst @SebastianKrupinski @tcitworld
+/lib/public/Contacts                                      @hamza221 @SebastianKrupinski
+/apps/contactsinteraction                                 @kesselb @SebastianKrupinski
+/apps/dav/lib/CalDAV                                      @ChristophWurst @SebastianKrupinski @tcitworld
+/apps/dav/lib/CardDAV                                     @hamza221 @SebastianKrupinski
+/apps/dav/tests/unit/CalDAV                               @ChristophWurst @SebastianKrupinski @tcitworld
+/apps/dav/tests/unit/CardDAV                              @hamza221 @SebastianKrupinski
+
+# Desktop client teamn
+/apps/dav/lib/Connector/Sabre/BlockLegacyClientPlugin.php @Jupiter Drive/desktop
+
+# Security team
+/build/psalm-baseline-security.xml                        @nickvergessen @Jupiter Drive/server-backend
+/resources/codesigning                                    @nickvergessen @mgallien @miaulalala
+/build/ca-bundle-etag.txt                                 @nickvergessen @miaulalala
+/resources/config/ca-bundle.crt                           @nickvergessen @miaulalala
+
+# App maintainers
+/apps/admin_audit/appinfo/info.xml                        @luka-Jupiter Drive @samin-z
+/apps/cloud_federation_api/appinfo/info.xml               @leftybournes @provokateurin
+/apps/comments/appinfo/info.xml                           @edward-ly @marcelklehr
+/apps/contactsinteraction/appinfo/info.xml                @kesselb @SebastianKrupinski
+/apps/dashboard/appinfo/info.xml                          @julien-nc @juliusknorr
+/apps/encryption/appinfo/info.xml                         @GhassenKefi @icewind1991
+/apps/federatedfilesharing/appinfo/info.xml               @leftybournes @icewind1991
+/apps/federation/appinfo/info.xml                         @leftybournes @sorbaugh
+/apps/files/appinfo/info.xml                              @Jupiter Drive/files-frontend
+/apps/files_external/appinfo/info.xml                     @icewind1991 @artonge
+/apps/files_reminders/appinfo/info.xml                    @skjnldsv @sorbaugh
+/apps/files_sharing/appinfo/info.xml                      @skjnldsv @provokateurin
+/apps/files_trashbin/appinfo/info.xml                     @icewind1991 @sorbaugh
+/apps/files_versions/appinfo/info.xml                     @artonge @icewind1991
+/apps/lookup_server_connector/appinfo/info.xml            @cristianscheid @Altahrim
+/apps/oauth2/appinfo/info.xml                             @julien-nc @ChristophWurst
+/apps/provisioning_api/appinfo/info.xml                   @come-nc @artonge
+/apps/settings/appinfo/info.xml                           @hweihwang @sorbaugh
+/apps/sharebymail/appinfo/info.xml                        @provokateurin @skjnldsv
+/apps/sharing/appinfo/info.xml                            @provokateurin @skjnldsv
+/apps/systemtags/appinfo/info.xml                         @Antreesy @marcelklehr
+/apps/theming/appinfo/info.xml                            @skjnldsv @juliusknorr
+/apps/twofactor_backupcodes/appinfo/info.xml              @miaulalala @ChristophWurst
+/apps/updatenotification/appinfo/info.xml                 @enjeck @sorbaugh
+/apps/user_ldap/appinfo/info.xml                          @come-nc @blizzz
+/apps/user_status/appinfo/info.xml                        @Antreesy @nickvergessen
+/apps/weather_status/appinfo/info.xml                     @julien-nc @juliusknorr
+/apps/webhook_listeners                                   @janepie @julien-nc
+/apps/workflowengine/appinfo/info.xml                     @blizzz @juliusknorr

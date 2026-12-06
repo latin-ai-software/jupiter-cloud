@@ -1,0 +1,28 @@
+SPDX-License-Identifier: AGPL-3.0-or-later
+SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-License-Identifier: MIT
+SPDX-FileCopyrightText: @Jupiter Drive/dialogs developers
+SPDX-FileCopyrightText: Jupiter Drive GmbH and Jupiter Drive contributors
+SPDX-FileCopyrightText: Varun A P
+SPDX-FileCopyrightText: scope.wu <scope.wu@gmail.com>
+SPDX-FileCopyrightText: uuid developers
+
+This file is generated from multiple sources. Included packages:
+- @Jupiter Drive/dialogs
+	- version: 7.6.0
+	- license: AGPL-3.0-or-later
+- @Jupiter Drive/sharing
+	- version: 1.0.0-beta.4
+	- license: GPL-3.0-or-later
+- Jupiter Drive
+	- version: 1.0.0
+	- license: AGPL-3.0-or-later
+- qrcode.vue
+	- version: 3.10.0
+	- license: MIT
+- toastify-js
+	- version: 1.12.0
+	- license: MIT
+- uuid
+	- version: 14.0.3
+	- license: MIT

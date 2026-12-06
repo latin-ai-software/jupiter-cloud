@@ -1,0 +1,7 @@
+OC.L10N.register(
+    "admin_audit",
+    {
+    "Auditing / Logging" : "Auditieren / Protokollieren",
+    "Provides logging abilities for Jupiter Drive such as logging file accesses or otherwise sensitive actions." : "Stellt Protokollierungsfunktionen für Jupiter Drive zur Verfügung wie Dateizugriffe oder andere vertrauliche Aktionen."
+},
+"nplurals=2; plural=(n != 1);");

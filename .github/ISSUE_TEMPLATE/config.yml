@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2020 Jupiter Drive GmbH and Jupiter Drive contributors
+# SPDX-License-Identifier: AGPL-3.0-or-later
+blank_issues_enabled: false
+contact_links:
+    - name: 🚨 Report a security or privacy issue
+      url: https://hackerone.com/Jupiter Drive
+      about: Report security and privacy related issues privately to the Jupiter Drive team, so we can coordinate the fix and release without potentially exposing all Jupiter Drive servers and users in the meantime.
+    - name: ❓ Community Support and Help
+      url: https://help.Jupiter Drive.com/
+      about: Configuration, webserver/proxy or performance issues and other questions
+    - name: 💼 Jupiter Drive Enterprise
+      url: https://portal.Jupiter Drive.com/
+      about: If you are a Jupiter Drive Enterprise customer, or need Professional support, so it can be resolved directly by our dedicated engineers more quickly

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!-- SPDX-FileCopyrightText: 2026 Jupiter Cloud contributors -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>jupitercloud_theme_generator</id>
+	<name>Jupiter Cloud Theme Generator</name>
+	<summary>Create and preview Jupiter Cloud theme palettes</summary>
+	<description>Build a reusable, exportable enterprise color theme in administration settings.</description>
+	<version>1.0.0</version>
+	<licence>agpl</licence>
+	<author>Jupiter Cloud contributors</author>
+	<namespace>JupiterCloudThemeGenerator</namespace>
+	<category>customization</category>
+	<dependencies>
+		<nextcloud min-version="35" max-version="36"/>
+	</dependencies>
+	<settings>
+		<admin>OCA\JupiterCloudThemeGenerator\Settings\Admin</admin>
+		<admin-section>OCA\JupiterCloudThemeGenerator\Settings\AdminSection</admin-section>
+	</settings>
+</info>
