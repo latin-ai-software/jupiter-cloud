@@ -724,14 +724,24 @@ export default defineComponent({
 .files-list {
 	&__header {
 		display: flex;
-		gap: var(--default-grid-baseline);
+		flex-wrap: wrap;
+		gap: calc(var(--default-grid-baseline) * 1.5);
 		align-items: center;
 		// Do not grow or shrink (vertically)
 		flex: 0 0;
 		max-width: 100%;
 		// Align with the navigation toggle icon
-		margin-block: var(--app-navigation-padding, 4px);
+		margin-block: 10px;
 		margin-inline: calc(var(--default-clickable-area) + 2 * var(--app-navigation-padding, 4px)) var(--app-navigation-padding, 4px);
+		padding: 8px 12px;
+		border: 1px solid var(--color-border);
+		border-radius: 16px;
+		background: linear-gradient(
+			135deg,
+			var(--color-main-background),
+			color-mix(in srgb, var(--color-primary-element) 4%, var(--color-main-background))
+		);
+		box-shadow: 0 6px 20px rgb(0 0 0 / 4%);
 
 		&--public {
 			// There is no navigation toggle on public shares
@@ -749,11 +759,19 @@ export default defineComponent({
 		}
 	}
 
+	&__header-upload-button {
+		min-height: 44px;
+		font-weight: 600;
+		border-radius: 12px;
+		box-shadow: 0 4px 12px color-mix(in srgb, var(--color-primary-element) 18%, transparent);
+	}
+
 	&__header-upload-button--narrow {
 		// this is teleported to body on narrow screens
 		position: fixed;
 		inset-block-end: calc(1.5 * var(--default-grid-baseline));
 		inset-inline-end: calc(1.5 * var(--default-grid-baseline));
+		border-radius: 50%;
 	}
 
 	&__before {

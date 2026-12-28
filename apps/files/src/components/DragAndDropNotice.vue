@@ -229,19 +229,21 @@ export default defineComponent({
 
 <style lang="scss" scoped>
 .files-list__drag-drop-notice {
+	position: absolute;
+	z-index: 20;
+	inset: 12px;
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	width: 100%;
-	// Breadcrumbs height + row thead height
-	min-height: calc(58px + 44px);
-	margin: 0;
+	border: 1px solid color-mix(in srgb, var(--color-primary-element) 24%, var(--color-border));
+	border-radius: 20px;
 	user-select: none;
-	color: var(--color-text-maxcontrast);
-	background-color: var(--color-main-background);
-	border-color: black;
+	color: var(--color-primary-element);
+	background-color: color-mix(in srgb, var(--color-primary-element) 8%, var(--color-main-background));
+	backdrop-filter: blur(8px);
 
 	h3 {
+		margin-block: 0;
 		margin-inline-start: 16px;
 		color: inherit;
 	}
@@ -250,11 +252,13 @@ export default defineComponent({
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		height: 15vh;
-		max-height: 70%;
-		padding: 0 5vw;
-		border: 2px var(--color-border-dark) dashed;
-		border-radius: var(--border-radius-large);
+		width: min(100%, 900px);
+		min-height: min(42vh, 360px);
+		padding: 32px;
+		border: 2px dashed var(--color-primary-element);
+		border-radius: 18px;
+		background-color: var(--color-main-background);
+		box-shadow: 0 16px 48px rgb(0 0 0 / 12%);
 	}
 }
 

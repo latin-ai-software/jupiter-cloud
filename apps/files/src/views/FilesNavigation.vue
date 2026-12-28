@@ -130,5 +130,13 @@ watchEffect(() => {
 	:deep(.app-navigation__content > ul.app-navigation__list) {
 		will-change: scroll-position;
 	}
+
+	:deep(.app-navigation-entry) {
+		border-radius: 12px;
+	}
+
+	:deep(.app-navigation-entry.active) {
+		background-color: color-mix(in srgb, var(--color-primary-element) 9%, var(--color-main-background));
+	}
 }
 </style>
